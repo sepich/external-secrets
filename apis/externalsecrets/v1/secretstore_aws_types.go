@@ -52,7 +52,7 @@ type AWSJWTAuth struct {
 }
 
 // AWSServiceType is a enum that defines the service/API that is used to fetch the secrets.
-// +kubebuilder:validation:Enum=SecretsManager;ParameterStore
+// +kubebuilder:validation:Enum=SecretsManager;ParameterStore;KMS
 type AWSServiceType string
 
 const (
@@ -62,6 +62,8 @@ const (
 	// AWSServiceParameterStore is the AWS SystemsManager ParameterStore service.
 	// see: https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html
 	AWSServiceParameterStore AWSServiceType = "ParameterStore"
+	// AWSServiceKMS is the AWS Key Management Service service, only decrypt secrets
+	AWSServiceKMS AWSServiceType = "KMS"
 )
 
 // SecretsManager defines how the provider behaves when interacting with AWS

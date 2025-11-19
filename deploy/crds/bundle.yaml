@@ -2711,6 +2711,7 @@ spec:
                           enum:
                             - SecretsManager
                             - ParameterStore
+                            - KMS
                           type: string
                         sessionTags:
                           description: AWS STS assume role session tags
@@ -14024,6 +14025,7 @@ spec:
                           enum:
                             - SecretsManager
                             - ParameterStore
+                            - KMS
                           type: string
                         sessionTags:
                           description: AWS STS assume role session tags
